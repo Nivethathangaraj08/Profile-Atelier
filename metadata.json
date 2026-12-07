@@ -1,0 +1,6 @@
+{
+  "name": "Profile Atelier",
+  "description": "Server-validated user profile card generator with Express, Joi schema validation, and safe text rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
